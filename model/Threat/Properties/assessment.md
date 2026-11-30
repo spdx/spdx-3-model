@@ -1,6 +1,6 @@
 SPDX-License-Identifier: Community-Spec-1.0.
 
-# assessments
+# assessment
 
 ## Summary
 
@@ -12,6 +12,6 @@ Different assessments performed.
 
 ## Metadata
 
-- name: assessments
+- name: assessment
 - Nature: ObjectProperty
 - Range: Assessment

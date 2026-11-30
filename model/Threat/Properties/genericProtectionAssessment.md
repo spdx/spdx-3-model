@@ -1,6 +1,6 @@
 SPDX-License-Identifier: Community-Spec-1.0.
 
-# genericProtection
+# genericProtectionAssessment
 
 ## Summary
 
@@ -12,6 +12,6 @@ Default conclusion of a protection on a generic component established by a given
 
 ## Metadata
 
-- name: genericProtection
+- name: genericProtectionAssessment
 - Nature: ObjectProperty
 - Range: Assessment

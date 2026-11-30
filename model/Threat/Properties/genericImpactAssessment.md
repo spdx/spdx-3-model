@@ -1,6 +1,6 @@
 SPDX-License-Identifier: Community-Spec-1.0.
 
-# genericImpact
+# genericImpactAssessment
 
 ## Summary
 
@@ -12,6 +12,6 @@ Default conclusion of an impact on a generic component imposed by a given threat
 
 ## Metadata
 
-- name: genericImpact
+- name: genericImpactAssessment
 - Nature: ObjectProperty
 - Range: Assessment
