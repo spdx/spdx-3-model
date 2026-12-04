@@ -4,13 +4,13 @@ SPDX-License-Identifier: Community-Spec-1.0
 
 ## Summary
 
-A Need is condition, objective or capability desired by a Role or Agent.
+A Need is condition, objective or capability desired by a Role.
 
 ## Description
 
-A Need represents the high-level intent expressed by Role or Agent. It defines the problem space or desired capability before it is translated into verifiable system requirements.
+A Need represents the high-level intent expressed by `Role`. It defines the problem space or desired capability before it is translated into verifiable system requirements.
 
-This entity captures the natural language expression of the Need via the need property, ensuring the originating Role or Agent's voice is preserved in the model.  Needs are distinct from System Requirements; needs express the underlying value, constraint or necessity that justifies the system's existence or behavior. Traceability from derived `Requirements` back to `Need` using the RelationshipType 'associatedWith' ensures alignment with originating expectations across business, mission, operational, and stakeholder contexts.
+This entity captures the natural language expression of the Need via the need property, ensuring the originating `Role` voice is preserved in the model.  Needs are distinct from System Requirements; needs express the underlying value, constraint or necessity that justifies the system's existence or behavior. Traceability from derived `Requirements` back to `Need` using the RelationshipType 'associatedWith' ensures alignment with originating expectations across business, mission, operational, and stakeholder contexts.
 
 ## Metadata
 
