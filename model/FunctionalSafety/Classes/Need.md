@@ -23,6 +23,10 @@ This entity captures the natural language expression of the Need via the need pr
 - need
   - type: xsd:string
   - minCount: 1
+- /Core/rationale
+    type: xsd:string
+    minCount: 0
+    maxCount: *
 - status
   - type: StatusType
   - minCount: 0
