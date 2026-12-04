@@ -4,7 +4,7 @@ SPDX-License-Identifier: Community-Spec-1.0
 
 ## Summary
 
-The relative ranking or precedence assigned to a Need.
+The relative ranking assigned to a Need.
 
 ## Description
 
