@@ -4,7 +4,7 @@ SPDX-License-Identifier: Community-Spec-1.0
 
 ## Summary
 
-A condition, objective or capability required by a role or element to solve a problem.
+The natural-language articulation of a `Need`.
 
 ## Description
 
