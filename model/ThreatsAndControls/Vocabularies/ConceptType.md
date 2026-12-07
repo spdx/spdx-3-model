@@ -17,14 +17,13 @@ currently supported types.
 
 ## Entries
 
-- securityRequirement: an externally defined security requirement. Using this reference type a Threat may be linked
-  to a security requirement defined in a standard or norm.
-- attackPattern: represents an attack pattern (such as CAPEC); see <https://capec.mitre.org/data/index.html>
-- attackTactic: represents an attack tactic (compare MITRE ATT&CK); see <https://attack.mitre.org/>
-- attackTechnique: represents an attack technique (compare MITRE ATT&CK); see <https://attack.mitre.org/>
-- attackProcedure: represents an attack procedure
-- weakness: represents a weakness (such as CWEs) that may be exploited; see <https://cwe.mitre.org/data/index.html>
-- securityControl: represents a security control
-- defenseTechnique: represents a technique establishing a defense
-- mitigation: an activity to reduce the potential impact
-- counterMeasure: a derived measure to address a potential threat
+- securityRequirement: An externally defined security requirement. Using this reference type a Threat may be linked to a security requirement defined in a standard or norm.
+- attackPattern: Represents an attack pattern (such as CAPEC); see <https://capec.mitre.org/data/index.html>
+- attackTactic: Represents an attack tactic (compare MITRE ATT&CK); see <https://attack.mitre.org/>
+- attackTechnique: Represents an attack technique (compare MITRE ATT&CK); see <https://attack.mitre.org/>
+- attackProcedure: Represents an attack procedure
+- weakness: Represents a weakness (such as CWEs) that may be exploited; see <https://cwe.mitre.org/data/index.html>
+- securityControl: Represents a security control
+- defenseTechnique: Represents a technique establishing a defense
+- mitigation: An activity to reduce the potential impact
+- counterMeasure: A derived measure to address a potential threat

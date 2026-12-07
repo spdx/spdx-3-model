@@ -17,6 +17,6 @@ reference target is a taxonomy.
 
 ## Entries
 
-- node-only: only the object shall be referenced; its children are not implied
-- subtree: the object and its subtree are implied
-- descendants-only: the object itself is not implied; yet all children are implied
+- node-only: Only the object shall be referenced; its children are not implied
+- subtree: The object and its subtree are implied
+- descendants-only: The object itself is not implied; yet all children are implied
