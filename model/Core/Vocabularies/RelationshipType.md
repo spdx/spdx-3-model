@@ -28,7 +28,7 @@ and another SpdxDocument.
 - basedOn: The `from` /ThreatsAndControls/Threat or /ThreatsAndControls/Control is based on the `to` Element. The use of the `basedOn` type is constrained to `ConceptRelationship` classed relationships.
 - configures: The `from` Element is a configuration applied to each `to` Element, during a LifecycleScopeType period.
 - conformsTo: The `from` Element conforms to each `to` /FunctionalSafety/Assumption or Specification.
-- constitutedBy: The `from` /ThreatsAndControls/Capability or /ThreatsAndControls/Asset is constituted by the `to` Element. 
+- constitutedBy: The `from` /ThreatsAndControls/Capability or /ThreatsAndControls/Asset is constituted by the `to` Element.
 - contains: The `from` Element contains each `to` Element.
 - coordinatedBy: The `from` /Security/Vulnerability is coordinatedBy the `to` Agent(s) (vendor, researcher, or consumer agent).
 - copiedTo: The `from` Element has been copied to each `to` Element.
