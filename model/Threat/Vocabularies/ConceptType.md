@@ -27,4 +27,4 @@ currently supported types.
 - securityControl: represents a security control
 - defenseTechnique: represents a technique establishing a defense
 - mitigation: an activity to reduce the potential impact
-- counterMeasure: a derived measure to address a potenital threat
+- counterMeasure: a derived measure to address a potential threat

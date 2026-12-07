@@ -16,7 +16,7 @@ controls into account.
 
 ## Metadata
 
-- name: Control
+- name: ConcludedThreatAssessment
 - SubclassOf: /Core/Element
 - Instantiability: Concrete
 
@@ -31,6 +31,6 @@ controls into account.
 - affectedSubject
   - type: /Core/Element
   - minCount: 1
-- impact
+- impactAssessment
   - type: Assessment
   - minCount: 1

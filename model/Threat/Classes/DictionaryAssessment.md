@@ -1,3 +1,5 @@
+SPDX-License-Identifier: Community-Spec-1.0
+
 # DictionaryAssessment
 
 ## Summary
@@ -16,9 +18,9 @@ Assessment using a custom specification and metrics.
 
 ## Properties
 
-- assessment
-  - type: DictionaryEntry
+- entry
+  - type: /Core/DictionaryEntry
   - minCount: 1
 - specification
-  - type: Specification
+  - type: /Core/Specification
   - minCount: 1

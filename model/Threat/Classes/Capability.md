@@ -24,12 +24,12 @@ a ConceptRelationship with relationship type 'constitutedBy'.
 
 ## Metadata
 
-- name: Asset
+- name: Capability
 - SubclassOf: /Core/Element
 - Instantiability: Concrete
 
 ## Properties
 
-- genericDemand
+- genericDemandAssessment
   - type: Assessment
   - minCount: 0

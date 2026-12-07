@@ -31,7 +31,7 @@ a ConceptRelationship with relationship type 'establishedBy'.
 
 ## Properties
 
-- genericProtection
+- genericProtectionAssessment
   - type: Assessment
   - minCount: 0
 - controlType
