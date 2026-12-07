@@ -14,11 +14,11 @@ operational failures.
 
 A Control can be described by concepts intending to establish protection:
 
-* Security Requirements,
-* Mitigations,
-* Countermeasures,
-* Operational Procedures,
-* Defense Techniques.
+- Security Requirements,
+- Mitigations,
+- Countermeasures,
+- Operational Procedures,
+- Defense Techniques.
 
 Controls can be linked to existing elements in an SPDX document. I.e. an SBOM may be linked to a Control using
 a ConceptRelationship with relationship type 'establishedBy'.

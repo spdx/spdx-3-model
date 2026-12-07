@@ -33,5 +33,3 @@ the following has to hold:
 1. for every `/ThreatsAndControls/Threat` there shall exist one or more `/Core/Relationship` of type `basedOn` having that element 
    as its `from` property and a `/ThreatsAndControls/ConceptReference`, `/Core/Requirement`, or `/Core/Element` as its `to`
    property.
-
-FIXME: add further profile conformance rules
