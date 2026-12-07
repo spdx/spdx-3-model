@@ -26,4 +26,3 @@ Reference metrics:
 - name: bindingCharacter
 - Nature: ObjectProperty
 - Range: Level
-

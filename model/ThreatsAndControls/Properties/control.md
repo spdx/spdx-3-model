@@ -15,4 +15,3 @@ Control evaluated within a ConcludedThreatAssessment.
 - name: control
 - Nature: ObjectProperty
 - Range: Control
-
