@@ -4,7 +4,7 @@ SPDX-License-Identifier: Community-Spec-1.0
 
 ## Summary
 
-Assessment using metrics as outlined in the BSI documentation. 
+Assessment using metrics as outlined in the BSI documentation.
 
 ## Description
 

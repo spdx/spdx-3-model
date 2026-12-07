@@ -4,7 +4,7 @@ SPDX-License-Identifier: Community-Spec-1.0
 
 ## Summary
 
-Allows to provide individual assessments of Threats and Controls with respect to assets and capabilities. 
+Allows to provide individual assessments of Threats and Controls with respect to assets and capabilities.
 
 ## Description
 
