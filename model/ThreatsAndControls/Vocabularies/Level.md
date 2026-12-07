@@ -17,9 +17,9 @@ The exact semantics of the levels low, medium, and high is dependent on the prop
 
 ## Entries
 
-- undefined: the value is not known or not yet determined
-- ignore: the metric is not evaluated; it does not apply or does not make sense in a given context
-- none: the metric was evaluated to be not relevant
-- low: the metric was evaluated to low
-- medium: the metric was evaluated to medium
-- high: the metric was evaluated to high
+- undefined: The value is not known or not yet determined
+- ignore: The metric is not evaluated; it does not apply or does not make sense in a given context
+- none: The metric was evaluated to be not relevant
+- low: The metric was evaluated to low
+- medium: The metric was evaluated to medium
+- high: The metric was evaluated to high
