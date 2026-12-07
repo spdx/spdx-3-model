@@ -10,8 +10,8 @@ Measures authentication.
 
 Evaluates the strength and effectiveness of authentication mechanisms.
 
-| **Impact** | **Protection** | **Demand** |
-|------------|----------------|------------|
+| **Impact**                                         | **Protection**                                                 | **Demand**                                     |
+|----------------------------------------------------|----------------------------------------------------------------|------------------------------------------------|
 | Measures the impact of a threat on authentication. | Measures the protection provided by authentication mechanisms. | Measures the required level of authentication. |
 
 ## Metadata
