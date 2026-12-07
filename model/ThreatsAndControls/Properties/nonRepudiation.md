@@ -12,7 +12,7 @@ Depending on the context of the assessment the metric covers different aspects o
 
 | **Impact**                                          | **Protection**                                    | **Demand**                                      |
 |-----------------------------------------------------|---------------------------------------------------|-------------------------------------------------|
-| Measures the impact of a threat on non-repudiation. | Measures the protection ensuring non-repudiation. | Measures the required level of non-repudiation. |    
+| Measures the impact of a threat on non-repudiation. | Measures the protection ensuring non-repudiation. | Measures the required level of non-repudiation. |
 
 Reference metrics:
 

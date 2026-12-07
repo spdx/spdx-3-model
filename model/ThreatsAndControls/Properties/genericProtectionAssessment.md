@@ -4,7 +4,7 @@ SPDX-License-Identifier: Community-Spec-1.0.
 
 ## Summary
 
-Generic protection assessment on the control. 
+Generic protection assessment on the control.
 
 ## Description
 

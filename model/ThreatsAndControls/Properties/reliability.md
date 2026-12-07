@@ -10,9 +10,9 @@ The property measures reliability.
 
 Depending on the context of the assessment the metric covers different aspects outlined as follows:
 
-| **Impact**                                      | **Protection** | **Demand** |
-|-------------------------------------------------|----------------|------------|
-| Measures the impact of a threat on reliability. |                |            |    
+| **Impact**                                      | **Protection**                                | **Demand**                       |
+|-------------------------------------------------|-----------------------------------------------|----------------------------------|
+| Measures the impact of a threat on reliability. | Measures the protection ensuring reliability. | Measures the reliability demand. |
 
 Reference metrics:
 

@@ -16,7 +16,7 @@ Depending on the context of the assessment the metric covers different aspects o
 
 Reference metrics:
 
-- [CVSS metrics of VI and SI](https://www.first.org/cvss/v4.0/specification-document#Confidentiality-Integrity-and-Availability-Requirements-CR-IR-AR): 
+- [CVSS metrics of VI and SI](https://www.first.org/cvss/v4.0/specification-document#Confidentiality-Integrity-and-Availability-Requirements-CR-IR-AR):
   Confidentiality refers to limiting information access and disclosure to only authorized
   users, as well as preventing access by, or disclosure to, unauthorized ones. The resulting score is greatest when the
   loss to the system is highest.

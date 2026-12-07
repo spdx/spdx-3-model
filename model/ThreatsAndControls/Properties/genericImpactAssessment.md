@@ -4,7 +4,7 @@ SPDX-License-Identifier: Community-Spec-1.0.
 
 ## Summary
 
-Generic impact assessment on the threat. 
+Generic impact assessment on the threat.
 
 ## Description
 

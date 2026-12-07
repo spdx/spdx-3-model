@@ -16,8 +16,8 @@ Depending on the context of the assessment the metric covers different aspects o
 
 Reference metrics:
 
-- [CVSS metrics of VI and SI](https://www.first.org/cvss/v4.0/specification-document#Confidentiality-Integrity-and-Availability-Requirements-CR-IR-AR): 
-  Integrity refers to the trustworthiness and veracity of information. Integrity of a system 
+- [CVSS metrics of VI and SI](https://www.first.org/cvss/v4.0/specification-document#Confidentiality-Integrity-and-Availability-Requirements-CR-IR-AR):
+  Integrity refers to the trustworthiness and veracity of information. Integrity of a system
   is impacted when an attacker causes unauthorized modification of system data.
 - [BSI Basic Protection](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Grundschutz/International/bsi_it_gs_comp_2022.pdf?__blob=publicationFile&v=2):
   Integrity refers to ensuring the correctness (intactness) of data and the correct functioning of

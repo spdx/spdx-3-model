@@ -14,10 +14,10 @@ The profile enables to communicate the context and conditions under which the ev
 approach envisions to convey both the resulting protective design and the intended deployment in which Vulnerabilities
 can be evaluated in context.
 
-The current approach is regarded to be result of a threat analysis or threat modeling endeavor. While the model does 
+The current approach is regarded to be result of a threat analysis or threat modeling endeavor. While the model does
 not capture the analysis or modeling process itself, it conveys and enables the resulting evaluation context, such that
 the vulnerabilities can be assessed in the same fashion by the supplier and the consumers of an SPDX document. Rather
-that a Threat Model the Threats and Controls namespace defines a Threat and Control harness, within which the hard- 
+that a Threat Model the Threats and Controls namespace defines a Threat and Control harness, within which the hard-
 and/or software described can be evaluated.
 
 ## Metadata
@@ -27,9 +27,8 @@ and/or software described can be evaluated.
 
 ## Profile conformance
 
-For an element collection to be conformant with this profile,
-the following has to hold:
+For an element collection to be conformant with this profile, the following has to hold:
 
-1. for every `/ThreatsAndControls/Threat` there shall exist one or more `/Core/Relationship` of type `basedOn` having that element 
-   as its `from` property and a `/ThreatsAndControls/ConceptReference`, `/Core/Requirement`, or `/Core/Element` as its `to`
-   property.
+1. for every `/ThreatsAndControls/Threat` there shall exist one or more `/Core/Relationship` of type `basedOn` having
+   that element as its `from` property and a `/ThreatsAndControls/ConceptReference`, `/Core/Requirement`, or
+   `/Core/Element` as its `to` property.
