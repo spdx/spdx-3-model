@@ -30,9 +30,8 @@ and/or software described can be evaluated.
 For an element collection to be conformant with this profile,
 the following has to hold:
 
-1. for every `/Threat/Threat` there shall exist one or more
-   `/Core/Relationship` of type `basedOn` having that element as
-   its `from` property and a `/Threat/ConceptReference` or `/Core/Requirement` as its `to`
+1. for every `/Threat/Threat` there shall exist one or more `/Core/Relationship` of type `basedOn` having that element 
+   as its `from` property and a `/Threat/ConceptReference`, `/Core/Requirement`, or `/Core/Element` as its `to`
    property.
 
 FIXME: add further profile conformance rules

@@ -25,8 +25,10 @@ and another SpdxDocument.
 - ancestorOf: The `from` Element is an ancestor of each `to` Element.
 - assumes: The `from` Element assumes each `to` /FunctionalSafety/Assumption.
 - availableFrom: The `from` Element is available from the additional supplier described by each `to` Element.
+- basedOn: The `from` /Threat/Threat or /Threat/Control is based on the `to` Element. The use of the `basedOn` type is constrained to `ConceptRelationship` classed relationships.
 - configures: The `from` Element is a configuration applied to each `to` Element, during a LifecycleScopeType period.
 - conformsTo: The `from` Element conforms to each `to` /FunctionalSafety/Assumption or Specification.
+- constitutedBy: The `from` /Threat/Capability or /Threat/Asset is constituted by the `to` Element. 
 - contains: The `from` Element contains each `to` Element.
 - coordinatedBy: The `from` /Security/Vulnerability is coordinatedBy the `to` Agent(s) (vendor, researcher, or consumer agent).
 - copiedTo: The `from` Element has been copied to each `to` Element.
@@ -36,7 +38,9 @@ and another SpdxDocument.
 - descendantOf: The `from` Element is a descendant of each `to` Element.
 - describes: The `from` Element describes each `to` Element. To denote the root(s) of a tree of elements in a collection, the rootElement property shall be used.
 - doesNotAffect: The `from` /Security/Vulnerability has no impact on each `to` Element. The use of the `doesNotAffect` is constrained to `/Security/VexNotAffectedVulnAssessmentRelationship` classed relationships.
+- establishedBy: The `from` /Threat/Control is established by the `to` Element.
 - evaluatedOn: The `from` Element has been evaluated on the `to` Element(s).
+- excludes: The `from` /Threat/Threat or /Threat/Control is excluding the `to` Element. The use of the `excludes` type is constrained to `ConceptRelationship` classed relationships.
 - expandsTo: The `from` Element expands out as an artifact described by each `to` Element.
 - exploitCreatedBy: The `from` /Security/Vulnerability has had an exploit created against it by each `to` Agent.
 - finetunedOn: The `from` Element has been finetuned on the `to` Element(s).
@@ -79,6 +83,7 @@ and another SpdxDocument.
 - hasTestCase: Every `to` Element is a test case for the `from` Element (`from` hasTestCase `to`).
 - hasUninstall: The `from` Element has each `to` Artifact uninstalled (removed from position for use) from it during a LifecycleScopeType period. To express the Agent doing the uninstall, link this relationship as the `from` in `performedBy`.
 - hasVariant: Every `to` Element is a variant the `from` Element (`from` hasVariant `to`).
+- impacts: The `from` /Threat/Threat impacts the `to` Element. The use of the `impacts` type is constrained to `AssessmentRelationship` classed relationships.
 - implementedBy: Each `to` Element contains or represents an implementation of the `from` Requirement (`from` implementedBy `to`).
 - invokedBy: The `from` Element was invoked by the `to` Agent, during a LifecycleScopeType period (for example, a /Build/Build element that describes a build step).
 - locatedAt: `from` Element located at a specific `to` Location. A time period is optional.
@@ -88,8 +93,10 @@ and another SpdxDocument.
 - patchedBy: Every `to` Element is a patch for the `from` Element (`from` patchedBy `to`).
 - performedBy: Every `from` Action, or Relationship of type hasInstall or hasUninstall, is performed by `to` Agent.
 - pretrainedOn: The `from` Element has been pretrained on the `to` Element(s).
+- protects: The `from` /Threat/Control protects the `to` Element. The use of the `protects` type is constrained to `AssessmentRelationship` classed relationships.
 - providesSupportFor: The `from` Agent provides support for each `to` Artifact. The use of the `providesSupportFor` type is constrained to `SupportRelationship` classed relationships.
 - publishedBy: Designates a `from` /Security/Vulnerability was made available for public use or reference by each `to` Agent.
+- relatedTo: The `from` /Threat/Threat or /Threat/Control is related to the `to` Element. The use of the `relatedTo` type is constrained to `ConceptRelationship` classed relationships.
 - reportedBy: Designates a `from` /Security/Vulnerability was first reported to a project, vendor, or tracking database for formal identification by each `to` Agent.
 - republishedBy: Designates a `from` /Security/Vulnerability's details were tracked, aggregated, and/or enriched to improve context (i.e. NVD) by each `to` Agent.
 - resolved: The `to` /SupplyChain/OutOfSpecAction is resolved in the `from` /SupplyChain/ResolutionAction.
