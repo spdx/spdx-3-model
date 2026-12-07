@@ -8,7 +8,7 @@ Enables to model conceptual relationships between Threats and Controls with othe
 
 ## Description
 
-The relationship can be used to describe a Threat or a Control using other elements or concepts. 
+The relationship can be used to describe a Threat or a Control using other elements or concepts.
 
 This relationship is restricted to the `basedOn`, `relatedTo`, and `excludes` relationship type.
 

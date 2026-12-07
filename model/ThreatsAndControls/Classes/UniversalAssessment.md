@@ -10,10 +10,10 @@ Assessment using an aggregate of metrics from different systems.
 
 Assessment using an aggregate of metrics from different systems including:
 
-* BasicAssessment
-* BsiAssessment
-* ParkerianHexadAssessment
-* MitreAssessment
+- BasicAssessment
+- BsiAssessment
+- ParkerianHexadAssessment
+- MitreAssessment
 
 In addition, metrics from other systems are contributed.
 

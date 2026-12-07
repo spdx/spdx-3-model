@@ -4,7 +4,7 @@ SPDX-License-Identifier: Community-Spec-1.0
 
 ## Summary
 
-Assessment using metrics as defined as Parkerian Hexad. 
+Assessment using metrics as defined as Parkerian Hexad.
 
 ## Description
 
