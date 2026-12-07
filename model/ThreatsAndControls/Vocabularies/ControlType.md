@@ -16,6 +16,6 @@ A control may be of technical, physical, or organizational type. ControlType enc
 
 ## Entries
 
-- technical: technical controls are established by technical means, i.e. mechanics, hardware or software
-- physical: physical controls are established by walls, fences, doors, locks or other tangible barriers or structures
-- organizational: policies, rules, administrative procedures, and management frameworks that define security expectations and govern human behavior.
+- technical: Technical controls are established by technical means, i.e. mechanics, hardware or software
+- physical: Physical controls are established by walls, fences, doors, locks or other tangible barriers or structures
+- organizational: Policies, rules, administrative procedures, and management frameworks that define security expectations and govern human behavior.

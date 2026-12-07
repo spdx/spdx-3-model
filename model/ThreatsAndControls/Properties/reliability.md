@@ -15,7 +15,8 @@ Depending on the context of the assessment the metric covers different aspects o
 | Measures the impact of a threat on reliability. |                |            |    
 
 Reference metrics:
-* [SOURCE:ISO 27000:2018, 3.48]:
+
+- [SOURCE:ISO 27000:2018, 3.48]:
   reliability - ability to perform as required, without failure, for a given time interval, under given conditions
   
 probability that a component can perform continuously, without failure, for a specified interval of time when operating under stated conditions
