@@ -9,7 +9,7 @@ Assessment using metrics as defined as Parkerian Hexad.
 ## Description
 
 Assessment using metrics as defined as Parkerian Hexad.
-See https://en.wikipedia.org/wiki/Parkerian_Hexad.
+See <https://en.wikipedia.org/wiki/Parkerian_Hexad>.
 
 ## Metadata
 

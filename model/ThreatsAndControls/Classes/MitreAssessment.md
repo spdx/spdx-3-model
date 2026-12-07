@@ -9,7 +9,7 @@ Assessment based on the MITRE Scope vocabulary.
 ## Description
 
 Assessment based on the MITRE Scope vocabulary.
-See https://cwe.mitre.org/data/xsd/cwe_schema_v7.2.xsd or https://capec.mitre.org/data/xsd/ap_schema_v3.5.xsd.
+See <https://cwe.mitre.org/data/xsd/cwe_schema_v7.2.xsd> or <https://capec.mitre.org/data/xsd/ap_schema_v3.5.xsd>.
 
 ## Metadata
 

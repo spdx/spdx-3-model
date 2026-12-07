@@ -9,7 +9,7 @@ Assessment using metrics as outlined in the BSI documentation.
 ## Description
 
 Assessment using metrics as outlined in the BSI documentation.
-See https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Grundschutz/International/Basic_Security.pdf?__blob=publicationFile&v=2
+See <https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Grundschutz/International/Basic_Security.pdf?__blob=publicationFile&v=2>
 
 ## Metadata
 
