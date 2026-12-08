@@ -1,6 +1,6 @@
 SPDX-License-Identifier: Community-Spec-1.0
 
-# status
+# needStatus
 
 ## Summary
 
@@ -12,6 +12,6 @@ The status property records the current progression state of an element througho
 
 ## Metadata
 
-- name: status
+- name: needStatus
 - Nature: ObjectProperty
 - Range: StatusType
