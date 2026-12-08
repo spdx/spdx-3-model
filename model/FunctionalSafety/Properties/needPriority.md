@@ -1,6 +1,6 @@
 SPDX-License-Identifier: Community-Spec-1.0
 
-# NeedPriority
+# needPriority
 
 ## Summary
 
@@ -14,6 +14,6 @@ By referencing a `/Core/DefinedType`, the property supports standardized classif
 
 ## Metadata
 
-- name: NeedPriority
+- name: needPriority
 - Nature: ObjectProperty
 - Range: /Core/DefinedType
