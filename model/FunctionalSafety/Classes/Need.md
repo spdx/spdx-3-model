@@ -27,11 +27,11 @@ This entity captures the natural language expression of the Need via the need pr
   - type: xsd:string
   - minCount: 0
   - maxCount: *
-- status
+- needStatus
   - type: StatusType
   - minCount: 0
   - maxCount: 1
-- priority
+- NeedPriority
   - type: /Core/DefinedType
   - minCount: 0
   - maxCount: 1
