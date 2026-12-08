@@ -1,6 +1,6 @@
 SPDX-License-Identifier: Community-Spec-1.0
 
-# StatusType
+# NeedStatusType
 
 ## Summary
 
@@ -12,7 +12,7 @@ The StatusType enumeration provides standardized lifecycle states for engineerin
 
 ## Metadata
 
-- name: StatusType
+- name: NeedStatusType
 
 ## Entries
 
