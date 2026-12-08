@@ -31,7 +31,7 @@ This entity captures the natural language expression of the Need via the need pr
   - type: StatusType
   - minCount: 0
   - maxCount: 1
-- NeedPriority
+- needPriority
   - type: /Core/DefinedType
   - minCount: 0
   - maxCount: 1
