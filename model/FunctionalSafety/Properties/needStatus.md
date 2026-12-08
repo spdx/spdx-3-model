@@ -14,4 +14,4 @@ The status property records the current progression state of an element througho
 
 - name: needStatus
 - Nature: ObjectProperty
-- Range: StatusType
+- Range: NeedStatusType
