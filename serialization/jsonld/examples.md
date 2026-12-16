@@ -30,7 +30,7 @@
 
 ## Relationships
 
-- [Relationship1 with Package contains two Files](examples/spdx_document3.json)
+- [Relationship1 with Package contains two Files](examples/relationship1.json)
 
 ## Tool
 
