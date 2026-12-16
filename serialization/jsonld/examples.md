@@ -6,7 +6,11 @@
 - [Organization1](examples/org1.json)
 - [Person1 with minimal CreationInfo](examples/person1.json)
 - [Person2 with full CreationInfo](examples/person2.json)
-- [Person3 with no CreationInfo](examples/person3.json)
+
+### Invalid example
+
+[Person3](examples/person3.json) fails SPDX 3.0.0 JSON Schema validation because
+it omits the required `creationInfo` property.
 
 ## Annotations
 
