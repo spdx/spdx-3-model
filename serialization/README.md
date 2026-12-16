@@ -38,7 +38,6 @@ Examples of how to serialize the following cases:
   - `Package` with `ExternalRef`
 - `Person`
   - `Person` with full `CreationInfo`
-  - `Person` with no `CreationInfo`
   - `Person` with minimal `CreationInfo`
   - Two `Person`s
 - `Relationship`
