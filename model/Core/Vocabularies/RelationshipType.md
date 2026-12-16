@@ -23,6 +23,7 @@ and another SpdxDocument.
 - affects: The `from` /Security/Vulnerability, Action or DefinedProcess affects each `to` Element.
 - amendedBy: The `from` Element is amended by each `to` Element.
 - ancestorOf: The `from` Element is an ancestor of each `to` Element.
+- associatedWith: the `from` /FunctionalSafety/Need or /FunctionalSafety/Assumption is associated with `to` Requirement. Note: The Requirement is not generally expected to singularly satisfy a particular Need. It is more likely that a set of Requirements is required to achieve a reasonable satisfaction of an expressed /FunctionalSafety/Need.
 - assumes: The `from` Element assumes each `to` /FunctionalSafety/Assumption.
 - availableFrom: The `from` Element is available from the additional supplier described by each `to` Element.
 - configures: The `from` Element is a configuration applied to each `to` Element, during a LifecycleScopeType period.
@@ -65,6 +66,7 @@ and another SpdxDocument.
 - hasInstall: The `from` Element has each `to` Artifact installed (placed into position for use) into it during a LifecycleScopeType period. To express the Agent doing the install, link this relationship as the `from` in `performedBy`.
 - hasInstance: The `from` Software/GenericPackage has more specific instances that are the `to` Element(s).
 - hasMetadata: Every `to` Element is metadata about the `from` Element (`from` hasMetadata `to`).
+- hasNeed: The `from` Element has the `to` /FunctionalSafety/Need.
 - hasOptionalComponent: Every `to` Element is an optional component of the `from` Element (`from` hasOptionalComponent `to`).
 - hasOptionalDependency: The `from` Element optionally depends on each `to` Element, during a LifecycleScopeType period.
 - hasOutput: The `from` Element generates each `to` Element as an output.
@@ -79,13 +81,15 @@ and another SpdxDocument.
 - hasTestCase: Every `to` Element is a test case for the `from` Element (`from` hasTestCase `to`).
 - hasUninstall: The `from` Element has each `to` Artifact uninstalled (removed from position for use) from it during a LifecycleScopeType period. To express the Agent doing the uninstall, link this relationship as the `from` in `performedBy`.
 - hasVariant: Every `to` Element is a variant the `from` Element (`from` hasVariant `to`).
-- implementedBy: The `from` Requirement is implemented in the `to` Element(s).
+- implementedBy: Each `to` Element contains or represents an implementation of the `from` Requirement or Specification (`from` implementedBy `to`).
+- isQualifiedFor: The `from` Element is qualified for or can provided the `to` Role.
 - invokedBy: The `from` Element was invoked by the `to` Agent, during a LifecycleScopeType period (for example, a /Build/Build element that describes a build step).
 - locatedAt: `from` Element located at a specific `to` Location. A time period is optional.
 - modifiedBy: The `from` Element is modified by each `to` Element.
 - other: Every `to` Element is related to the `from` Element where the relationship type is not described by any of the SPDX relationship types (this relationship is directionless).
 - packagedBy: Every `to` Element is a packaged instance of the `from` Element (`from` packagedBy `to`).
-- patchedBy: Every `to` Element is a patch for the `from` Element (`from` patchedBy `to`).
+- patchFor: The `from` Element is a patch that can be applied to each `to` Element. It does not state whether the patch has been applied; use `patchedBy` for a patch that has been applied.
+- patchedBy: Every `to` Element is a patch that has been applied to the `from` Element (`from` patchedBy `to`).
 - performedBy: Every `from` Action, or Relationship of type hasInstall or hasUninstall, is performed by `to` Agent.
 - pretrainedOn: The `from` Element has been pretrained on the `to` Element(s).
 - providesAlgorithm: The `from` Element provides Algorithm `to` CryptographicAlgorithm during a LifecycleScopedRelationship. The `from` must provide all valid branches that is defined in the `to` CryptographicAlgorithm.
@@ -541,13 +545,14 @@ and another SpdxDocument.
         }
 
 - implementedBy_from
-  - message: When relationship is implementedBy, from must be a Requirement
+  - message: When relationship is implementedBy, from must be a Requirement or a Specification
   - query: <<<
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/implementedBy> .
             $this <Core/from> ?from .
             FILTER NOT EXISTS { ?from rdf:type/rdfs:subClassOf* <Core/Requirement> }
+            FILTER NOT EXISTS { ?from rdf:type/rdfs:subClassOf* <Core/Specification> }
         }
 
 - invokedBy_to
