@@ -115,7 +115,7 @@ and another SpdxDocument.
 ## SPARQL
 
 - affects_from
-  - message: When relationship is affects, from must be a Vulnerability, Action, or DefinedProcess
+  - message: When relationship is affects, from shall be a Vulnerability, Action, or DefinedProcess
   - query: <<<
 
         SELECT $this WHERE {
@@ -127,7 +127,7 @@ and another SpdxDocument.
         }
 
 - assumes_to
-  - message: When relationship is assumes, to must be an Assumption
+  - message: When relationship is assumes, to shall be an Assumption
   - query: <<<
 
         SELECT $this WHERE {
@@ -137,7 +137,7 @@ and another SpdxDocument.
         }
 
 - configures_type
-  - message: When relationship is configures, class must be LifecycleScopedRelationship
+  - message: When relationship is configures, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -146,7 +146,7 @@ and another SpdxDocument.
         }
 
 - conformsTo_to
-  - message: When relationship is conformsTo, to must be an Assumption or Specification
+  - message: When relationship is conformsTo, to shall be an Assumption or Specification
   - query: <<<
 
         SELECT $this WHERE {
@@ -157,7 +157,7 @@ and another SpdxDocument.
         }
 
 - coordinatedBy_from
-  - message: When relationship is coordinatedBy, from must be a Vulnerability
+  - message: When relationship is coordinatedBy, from shall be a Vulnerability
   - query: <<<
 
         SELECT $this WHERE {
@@ -188,7 +188,7 @@ and another SpdxDocument.
         }
 
 - delegatedTo_from
-  - message: When relationship is delegatedTo, from must be an Agent
+  - message: When relationship is delegatedTo, from shall be an Agent
   - query: <<<
 
         SELECT $this WHERE {
@@ -198,7 +198,7 @@ and another SpdxDocument.
         }
 
 - delegatedTo_to
-  - message: When relationship is delegatedTo, to must be a Relationship whose relationshipType is invokedBy
+  - message: When relationship is delegatedTo, to shall be a Relationship whose relationshipType is invokedBy
   - query: <<<
 
         SELECT $this WHERE {
@@ -211,7 +211,7 @@ and another SpdxDocument.
         }
 
 - delegatedTo_type
-  - message: When relationship is delegatedTo, class must be LifecycleScopedRelationship
+  - message: When relationship is delegatedTo, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -220,7 +220,7 @@ and another SpdxDocument.
         }
 
 - dependsOn_type
-  - message: When relationship is dependsOn, class must be LifecycleScopedRelationship
+  - message: When relationship is dependsOn, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -229,7 +229,7 @@ and another SpdxDocument.
         }
 
 - doesNotAffect_from
-  - message: When relationship is doesNotAffect, from must be a Vulnerability
+  - message: When relationship is doesNotAffect, from shall be a Vulnerability
   - query: <<<
 
         SELECT $this WHERE {
@@ -239,7 +239,7 @@ and another SpdxDocument.
         }
 
 - doesNotAffect_type
-  - message: When relationship is doesNotAffect, class must be VexNotAffectedVulnAssessmentRelationship
+  - message: When relationship is doesNotAffect, class shall be VexNotAffectedVulnAssessmentRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -248,7 +248,7 @@ and another SpdxDocument.
         }
 
 - exploitCreatedBy_to
-  - message: When relationship is exploitCreatedBy, to must be an Agent
+  - message: When relationship is exploitCreatedBy, to shall be an Agent
   - query: <<<
 
         SELECT $this WHERE {
@@ -258,7 +258,7 @@ and another SpdxDocument.
         }
 
 - fixedBy_from
-  - message: When relationship is fixedBy, from must be a Vulnerability
+  - message: When relationship is fixedBy, from shall be a Vulnerability
   - query: <<<
 
         SELECT $this WHERE {
@@ -268,7 +268,7 @@ and another SpdxDocument.
         }
 
 - fixedBy_to
-  - message: When relationship is fixedBy, to must be an Agent
+  - message: When relationship is fixedBy, to shall be an Agent
   - query: <<<
 
         SELECT $this WHERE {
@@ -278,7 +278,7 @@ and another SpdxDocument.
         }
 
 - fixedIn_from
-  - message: When relationship is fixedIn, from must be a Vulnerability
+  - message: When relationship is fixedIn, from shall be a Vulnerability
   - query: <<<
 
         SELECT $this WHERE {
@@ -288,7 +288,7 @@ and another SpdxDocument.
         }
 
 - fixedIn_type
-  - message: When relationship is fixedIn, class must be VexFixedVulnAssessmentRelationship
+  - message: When relationship is fixedIn, class shall be VexFixedVulnAssessmentRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -297,7 +297,7 @@ and another SpdxDocument.
         }
 
 - foundBy_to
-  - message: When relationship is foundBy, to must be an Agent
+  - message: When relationship is foundBy, to shall be an Agent
   - query: <<<
 
         SELECT $this WHERE {
@@ -307,7 +307,7 @@ and another SpdxDocument.
         }
 
 - hasAssessmentFor_from
-  - message: When relationship is hasAssessmentFor, from must be a Vulnerability
+  - message: When relationship is hasAssessmentFor, from shall be a Vulnerability
   - query: <<<
 
         SELECT $this WHERE {
@@ -317,7 +317,7 @@ and another SpdxDocument.
         }
 
 - hasAssessmentFor_type
-  - message: When relationship is hasAssessmentFor, class must be VulnAssessmentRelationship
+  - message: When relationship is hasAssessmentFor, class shall be VulnAssessmentRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -326,7 +326,7 @@ and another SpdxDocument.
         }
 
 - hasAssociatedVulnerability_to
-  - message: When relationship is hasAssociatedVulnerability, to must be a Vulnerability
+  - message: When relationship is hasAssociatedVulnerability, to shall be a Vulnerability
   - query: <<<
 
         SELECT $this WHERE {
@@ -336,7 +336,7 @@ and another SpdxDocument.
         }
 
 - hasConcludedLicense_to
-  - message: When relationship is hasConcludedLicense, to must be an AnyLicenseInfo
+  - message: When relationship is hasConcludedLicense, to shall be an AnyLicenseInfo
   - query: <<<
 
         SELECT $this WHERE {
@@ -346,7 +346,7 @@ and another SpdxDocument.
         }
 
 - hasContactPoint_to
-  - message: When relationship is hasContactPoint, to must be an Agent
+  - message: When relationship is hasContactPoint, to shall be an Agent
   - query: <<<
 
         SELECT $this WHERE {
@@ -356,7 +356,7 @@ and another SpdxDocument.
         }
 
 - hasContactPoint_type
-  - message: When relationship is hasContactPoint, class must be ContactPointRelationship
+  - message: When relationship is hasContactPoint, class shall be ContactPointRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -365,7 +365,7 @@ and another SpdxDocument.
         }
 
 - hasDeclaredLicense_to
-  - message: When relationship is hasDeclaredLicense, to must be an AnyLicenseInfo
+  - message: When relationship is hasDeclaredLicense, to shall be an AnyLicenseInfo
   - query: <<<
 
         SELECT $this WHERE {
@@ -375,7 +375,7 @@ and another SpdxDocument.
         }
 
 - hasDynamicLink_type
-  - message: When relationship is hasDynamicLink, class must be LifecycleScopedRelationship
+  - message: When relationship is hasDynamicLink, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -384,7 +384,7 @@ and another SpdxDocument.
         }
 
 - hasHost_from
-  - message: When relationship is hasHost, from must be a Build
+  - message: When relationship is hasHost, from shall be a Build
   - query: <<<
 
         SELECT $this WHERE {
@@ -394,7 +394,7 @@ and another SpdxDocument.
         }
 
 - hasHost_type
-  - message: When relationship is hasHost, class must be LifecycleScopedRelationship
+  - message: When relationship is hasHost, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -403,7 +403,7 @@ and another SpdxDocument.
         }
 
 - hasInput_from
-  - message: When relationship is hasInput, from must be a Build, DefinedProcess, or Action
+  - message: When relationship is hasInput, from shall be a Build, DefinedProcess, or Action
   - query: <<<
 
         SELECT $this WHERE {
@@ -415,7 +415,7 @@ and another SpdxDocument.
         }
 
 - hasInstall_to
-  - message: When relationship is hasInstall, to must be an Artifact
+  - message: When relationship is hasInstall, to shall be an Artifact
   - query: <<<
 
         SELECT $this WHERE {
@@ -425,7 +425,7 @@ and another SpdxDocument.
         }
 
 - hasInstall_type
-  - message: When relationship is hasInstall, class must be LifecycleScopedRelationship
+  - message: When relationship is hasInstall, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -434,7 +434,7 @@ and another SpdxDocument.
         }
 
 - hasOptionalDependency_type
-  - message: When relationship is hasOptionalDependency, class must be LifecycleScopedRelationship
+  - message: When relationship is hasOptionalDependency, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -443,7 +443,7 @@ and another SpdxDocument.
         }
 
 - hasPrerequisite_type
-  - message: When relationship is hasPrerequisite, class must be LifecycleScopedRelationship
+  - message: When relationship is hasPrerequisite, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -452,7 +452,7 @@ and another SpdxDocument.
         }
 
 - hasProvidedDependency_type
-  - message: When relationship is hasProvidedDependency, class must be LifecycleScopedRelationship
+  - message: When relationship is hasProvidedDependency, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -461,7 +461,7 @@ and another SpdxDocument.
         }
 
 - hasRequirement_type
-  - message: When relationship is hasRequirement, class must be LifecycleScopedRelationship
+  - message: When relationship is hasRequirement, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -470,7 +470,7 @@ and another SpdxDocument.
         }
 
 - hasResolution_from
-  - message: When relationship is hasResolution, from must be a ResolutionAction
+  - message: When relationship is hasResolution, from shall be a ResolutionAction
   - query: <<<
 
         SELECT $this WHERE {
@@ -480,7 +480,7 @@ and another SpdxDocument.
         }
 
 - hasResolution_to
-  - message: When relationship is hasResolution, to must be an OutOfSpecAction
+  - message: When relationship is hasResolution, to shall be an OutOfSpecAction
   - query: <<<
 
         SELECT $this WHERE {
@@ -490,7 +490,7 @@ and another SpdxDocument.
         }
 
 - hasRoleIn_type
-  - message: When relationship is hasRoleIn, class must be RoleRelationship
+  - message: When relationship is hasRoleIn, class shall be RoleRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -499,7 +499,7 @@ and another SpdxDocument.
         }
 
 - hasSpecification_type
-  - message: When relationship is hasSpecification, class must be LifecycleScopedRelationship
+  - message: When relationship is hasSpecification, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -508,7 +508,7 @@ and another SpdxDocument.
         }
 
 - hasStaticLink_type
-  - message: When relationship is hasStaticLink, class must be LifecycleScopedRelationship
+  - message: When relationship is hasStaticLink, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -517,7 +517,7 @@ and another SpdxDocument.
         }
 
 - hasTest_type
-  - message: When relationship is hasTest, class must be LifecycleScopedRelationship
+  - message: When relationship is hasTest, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -526,7 +526,7 @@ and another SpdxDocument.
         }
 
 - hasUninstall_to
-  - message: When relationship is hasUninstall, to must be an Artifact
+  - message: When relationship is hasUninstall, to shall be an Artifact
   - query: <<<
 
         SELECT $this WHERE {
@@ -536,7 +536,7 @@ and another SpdxDocument.
         }
 
 - hasUninstall_type
-  - message: When relationship is hasUninstall, class must be LifecycleScopedRelationship
+  - message: When relationship is hasUninstall, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -545,7 +545,7 @@ and another SpdxDocument.
         }
 
 - implementedBy_from
-  - message: When relationship is implementedBy, from must be a Requirement or a Specification
+  - message: When relationship is implementedBy, from shall be a Requirement or a Specification
   - query: <<<
 
         SELECT $this WHERE {
@@ -556,7 +556,7 @@ and another SpdxDocument.
         }
 
 - invokedBy_to
-  - message: When relationship is invokedBy, to must be an Agent
+  - message: When relationship is invokedBy, to shall be an Agent
   - query: <<<
 
         SELECT $this WHERE {
@@ -566,7 +566,7 @@ and another SpdxDocument.
         }
 
 - invokedBy_type
-  - message: When relationship is invokedBy, class must be LifecycleScopedRelationship
+  - message: When relationship is invokedBy, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -575,7 +575,7 @@ and another SpdxDocument.
         }
 
 - performedBy_from
-  - message: When relationship is performedBy, from must be an Action or a Relationship of type hasInstall or hasUninstall
+  - message: When relationship is performedBy, from shall be an Action or a Relationship of type hasInstall or hasUninstall
   - query: <<<
 
         SELECT $this WHERE {
@@ -587,7 +587,7 @@ and another SpdxDocument.
         }
 
 - performedBy_to
-  - message: When relationship is performedBy, to must be an Agent
+  - message: When relationship is performedBy, to shall be an Agent
   - query: <<<
 
         SELECT $this WHERE {
@@ -597,7 +597,7 @@ and another SpdxDocument.
         }
 
 - providesSupportFor_from
-  - message: When relationship is providesSupportFor, from must be an Agent
+  - message: When relationship is providesSupportFor, from shall be an Agent
   - query: <<<
 
         SELECT $this WHERE {
@@ -607,7 +607,7 @@ and another SpdxDocument.
         }
 
 - providesSupportFor_to
-  - message: When relationship is providesSupportFor, to must be an Artifact
+  - message: When relationship is providesSupportFor, to shall be an Artifact
   - query: <<<
 
         SELECT $this WHERE {
@@ -617,7 +617,7 @@ and another SpdxDocument.
         }
 
 - providesSupportFor_type
-  - message: When relationship is providesSupportFor, class must be SupportRelationship
+  - message: When relationship is providesSupportFor, class shall be SupportRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -626,7 +626,7 @@ and another SpdxDocument.
         }
 
 - publishedBy_from
-  - message: When relationship is publishedBy, from must be a Vulnerability
+  - message: When relationship is publishedBy, from shall be a Vulnerability
   - query: <<<
 
         SELECT $this WHERE {
@@ -636,7 +636,7 @@ and another SpdxDocument.
         }
 
 - publishedBy_to
-  - message: When relationship is publishedBy, to must be an Agent
+  - message: When relationship is publishedBy, to shall be an Agent
   - query: <<<
 
         SELECT $this WHERE {
@@ -646,7 +646,7 @@ and another SpdxDocument.
         }
 
 - reportedBy_from
-  - message: When relationship is reportedBy, from must be a Vulnerability
+  - message: When relationship is reportedBy, from shall be a Vulnerability
   - query: <<<
 
         SELECT $this WHERE {
@@ -656,7 +656,7 @@ and another SpdxDocument.
         }
 
 - reportedBy_to
-  - message: When relationship is reportedBy, to must be an Agent
+  - message: When relationship is reportedBy, to shall be an Agent
   - query: <<<
 
         SELECT $this WHERE {
@@ -666,7 +666,7 @@ and another SpdxDocument.
         }
 
 - republishedBy_from
-  - message: When relationship is republishedBy, from must be a Vulnerability
+  - message: When relationship is republishedBy, from shall be a Vulnerability
   - query: <<<
 
         SELECT $this WHERE {
@@ -676,7 +676,7 @@ and another SpdxDocument.
         }
 
 - republishedBy_to
-  - message: When relationship is republishedBy, to must be an Agent
+  - message: When relationship is republishedBy, to shall be an Agent
   - query: <<<
 
         SELECT $this WHERE {
@@ -686,7 +686,7 @@ and another SpdxDocument.
         }
 
 - resolved_from
-  - message: When relationship is resolved, from must be a ResolutionAction
+  - message: When relationship is resolved, from shall be a ResolutionAction
   - query: <<<
 
         SELECT $this WHERE {
@@ -696,7 +696,7 @@ and another SpdxDocument.
         }
 
 - resolved_to
-  - message: When relationship is resolved, to must be an OutOfSpecAction
+  - message: When relationship is resolved, to shall be an OutOfSpecAction
   - query: <<<
 
         SELECT $this WHERE {
@@ -706,7 +706,7 @@ and another SpdxDocument.
         }
 
 - runsOn_to
-  - message: When relationship is runsOn, to must be a Hardware
+  - message: When relationship is runsOn, to shall be a Hardware
   - query: <<<
 
         SELECT $this WHERE {
@@ -716,7 +716,7 @@ and another SpdxDocument.
         }
 
 - runsOn_type
-  - message: When relationship is runsOn, class must be LifecycleScopedRelationship
+  - message: When relationship is runsOn, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -725,7 +725,7 @@ and another SpdxDocument.
         }
 
 - serializedInArtifact_from
-  - message: When relationship is serializedInArtifact, from must be a SpdxDocument
+  - message: When relationship is serializedInArtifact, from shall be a SpdxDocument
   - query: <<<
 
         SELECT $this WHERE {
@@ -735,7 +735,7 @@ and another SpdxDocument.
         }
 
 - serializedInArtifact_to
-  - message: When relationship is serializedInArtifact, to must be an Artifact
+  - message: When relationship is serializedInArtifact, to shall be an Artifact
   - query: <<<
 
         SELECT $this WHERE {
@@ -745,7 +745,7 @@ and another SpdxDocument.
         }
 
 - tracedToDetail_from
-  - message: When relationship is tracedToDetail, from must be a Requirement
+  - message: When relationship is tracedToDetail, from shall be a Requirement
   - query: <<<
 
         SELECT $this WHERE {
@@ -755,7 +755,7 @@ and another SpdxDocument.
         }
 
 - tracedToDetail_to
-  - message: When relationship is tracedToDetail, to must be a Requirement
+  - message: When relationship is tracedToDetail, to shall be a Requirement
   - query: <<<
 
         SELECT $this WHERE {
@@ -765,7 +765,7 @@ and another SpdxDocument.
         }
 
 - underInvestigationFor_from
-  - message: When relationship is underInvestigationFor, from must be a Vulnerability
+  - message: When relationship is underInvestigationFor, from shall be a Vulnerability
   - query: <<<
 
         SELECT $this WHERE {
@@ -775,7 +775,7 @@ and another SpdxDocument.
         }
 
 - underInvestigationFor_type
-  - message: When relationship is underInvestigationFor, class must be VexUnderInvestigationVulnAssessmentRelationship
+  - message: When relationship is underInvestigationFor, class shall be VexUnderInvestigationVulnAssessmentRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -784,7 +784,7 @@ and another SpdxDocument.
         }
 
 - usesTool_type
-  - message: When relationship is usesTool, class must be LifecycleScopedRelationship
+  - message: When relationship is usesTool, class shall be LifecycleScopedRelationship
   - query: <<<
 
         SELECT $this WHERE {
@@ -793,7 +793,7 @@ and another SpdxDocument.
         }
 
 - verifiedBy_from
-  - message: When relationship is verifiedBy, from must be a Requirement
+  - message: When relationship is verifiedBy, from shall be a Requirement
   - query: <<<
 
         SELECT $this WHERE {
@@ -803,7 +803,7 @@ and another SpdxDocument.
         }
 
 - verifiedBy_to
-  - message: When relationship is verifiedBy, to must be a RequirementVerification
+  - message: When relationship is verifiedBy, to shall be a RequirementVerification
   - query: <<<
 
         SELECT $this WHERE {
