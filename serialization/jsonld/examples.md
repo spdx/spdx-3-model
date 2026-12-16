@@ -9,8 +9,8 @@
 
 ### Invalid example
 
-[Person3](examples/person3.json) fails SPDX 3.0.0 JSON Schema validation because
-it omits the required `creationInfo` property.
+- [Person3](examples/person3.json) fails SPDX 3.0 JSON Schema validation because
+  it omits the required `creationInfo` property.
 
 ## Annotations
 
