@@ -7,11 +7,6 @@
 - [Person1 with minimal CreationInfo](examples/person1.json)
 - [Person2 with full CreationInfo](examples/person2.json)
 
-### Invalid example
-
-- [Person3](examples/person3.json) fails SPDX 3.0 JSON Schema validation because
-  it omits the required `creationInfo` property.
-
 ## Annotations
 
 - [Annotation1](examples/annotation1.json)
