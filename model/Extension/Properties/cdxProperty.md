@@ -4,7 +4,7 @@ SPDX-License-Identifier: Community-Spec-1.0
 
 ## Summary
 
-Provides a collection of property entries.
+Provides a CycloneDX-compatible property entry.
 
 ## Description
 
