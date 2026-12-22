@@ -35,7 +35,7 @@ If each split is a DatasetPackage, a model can be `trainedOn` one split and
 - ancestorOf: Describes the same lineage from a source dataset to its derived
   datasets.
 - hasVariant: Describes the relationship from a dataset to an alternative form
-  of it, such as another file format or an anonymized edition.
+  of it, such as another file format or a compressed copy.
 - copiedTo: Describes the relationship from a dataset to a copy of it, such as
   a mirror.
 
@@ -93,15 +93,38 @@ reviews can reach the source.
   deleted from it, such as after an opt-out or takedown request.
 
 To find what a removed file or a poisoned sample may have reached, follow
-`ancestorOf` to the derived datasets, then find the models that are
-`trainedOn`, `pretrainedOn`, or `finetunedOn` any of them. Those models may
-need review or retraining.
+`ancestorOf`, or `descendantOf` in reverse, to the derived datasets. Then find
+the models that are `trainedOn`, `pretrainedOn`, or `finetunedOn` any of them.
+Those models may need review or retraining.
 
 *Lifecycle scope*
 
 The `usesTool` and `invokedBy` types shall be used with a
 LifecycleScopedRelationship. Its `scope` property is "build" for a data
 preparation run and "runtime" for an agent that looks up data as it runs.
+
+The Build profile also requires the `hasInput` and `hasOutput` relationships
+of a Build to be LifecycleScopedRelationships with the "build" scope.
+
+*SBOM types in the data lifecycle*
+
+The `sbomType` property of an Sbom indicates when and how the SBOM was made.
+For a dataset, the types can be read as follows:
+
+- design: Made while the dataset is planned. Lists the intended sources, some
+  of which may not exist yet.
+- source: Made from the raw data as collected and the preparation scripts.
+- build: Made as part of preparation, such as cleaning, labeling,
+  anonymization, or splitting.
+- analyzed: Made from the finished dataset, such as by profiling it or by
+  scanning it for licenses or personal information.
+- deployed: Lists the dataset as installed on a system, such as a knowledge
+  base loaded for an AI agent.
+- runtime: Made by observing the running system. Lists the datasets actually
+  accessed.
+
+The lifecycles of data and models are linked: a dataset that is the output of
+data preparation can be an input in the "source" SBOM of a model.
 
 ## Metadata
 
