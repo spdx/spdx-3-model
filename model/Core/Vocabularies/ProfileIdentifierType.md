@@ -27,9 +27,8 @@ classes defined in other profiles.
 
 - core: The element follows the Core profile specification.
 - software: The element follows the Software profile specification.
-- licensing: The element follows the Licensing profile specification.
-- simpleLicensing: **DEPRECATED in SPDX 3.1.** Use "licensing" instead. The element follows the SimpleLicensing profile specification.
-- expandedLicensing: **DEPRECATED in SPDX 3.1.**  Use "licensing" instead. The element follows the ExpandedLicensing profile specification.
+- simpleLicensing: The element follows the SimpleLicensing profile specification.
+- expandedLicensing: The element follows the ExpandedLicensing profile specification.
 - security: The element follows the Security profile specification.
 - build: The element follows the Build profile specification.
 - ai: The element follows the AI profile specification.
