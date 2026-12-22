@@ -15,11 +15,11 @@
       "name": "Doc 159 - two File elements",
       "profileConformance": ["core", "software"],
       "element": [
-        "https://some.namespace#File1",
+        "https://some.namespace#file1",
         "https://spdx.dev/elements/3F26391C#spdx-spec-v2.3"
       ],
       "rootElement": [
-        "https://some.namespace#File1"
+        "https://some.namespace#file1"
       ]
     },
     {
