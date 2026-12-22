@@ -57,8 +57,11 @@ relationship.
 
 *Training provenance*
 
-A training or fine-tuning run can be described by a Build element from the
-Build profile. The Build `hasInput` the base model and the datasets,
+Training can be described as a build: it takes data, code, configuration, and
+sometimes a base model as inputs, and produces a model as output.
+
+A training or fine-tuning run can therefore be described by a Build element
+from the Build profile. The Build `hasInput` the base model and the datasets,
 `hasOutput` the resulting model, `usesTool` the training framework, and is
 `invokedBy` the responsible Agent.
 
