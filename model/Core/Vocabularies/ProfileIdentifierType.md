@@ -17,6 +17,8 @@ Core profile unique to the domain covered by the profile.
 The profile may also contain additional restrictions on existing properties and
 classes defined in other profiles.
 
+**"extension" is removed from the list since 3.1.**
+
 ## Metadata
 
 - name: ProfileIdentifierType
@@ -31,7 +33,6 @@ classes defined in other profiles.
 - build: The element follows the Build profile specification.
 - ai: The element follows the AI profile specification.
 - dataset: The element follows the Dataset profile specification.
-- extension: The element follows the Extension profile specification.
 - lite: The element follows the Lite profile specification.
 - hardware: The element follows the Hardware profile specification.
 - supplyChain: The element follows the SupplyChain profile specification.
