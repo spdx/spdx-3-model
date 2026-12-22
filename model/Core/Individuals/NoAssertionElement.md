@@ -29,6 +29,7 @@ no assertion is being made about any potential descendants of Element1.
 
 - name: NoAssertionElement
 - type: IndividualElement
+- IRI: https://spdx.org/rdf/3.0.1/terms/Core/NoAssertionElement
 
 ## Property Values
 

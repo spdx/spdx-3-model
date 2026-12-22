@@ -23,6 +23,7 @@ Element1 has no descendants.
 
 - name: NoneElement
 - type: IndividualElement
+- IRI: https://spdx.org/rdf/3.0.1/terms/Core/NoneElement
 
 ## Property Values
 
