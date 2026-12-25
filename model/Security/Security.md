@@ -22,3 +22,4 @@ standalone VEX document that refers to elements of an existing SBOM.
 
 - id: https://spdx.org/rdf/3/terms/Security
 - name: Security
+- preferredNamespacePrefix: spdx3sc
