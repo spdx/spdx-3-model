@@ -4,11 +4,11 @@ SPDX-License-Identifier: Community-Spec-1.0
 
 ## Summary
 
-Provides a map of a property name to a value.
+Provides a CycloneDX-compatible property entry.
 
 ## Description
 
-This field provides a mapping of a name to a value.
+Each `CdxPropertyEntry` has a name and an optional value.
 
 This is intended to be compatible with the CycloneDX property `properties`.
 
