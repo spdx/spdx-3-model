@@ -38,3 +38,4 @@ classes defined in other profiles.
 - operations: The element follows the Operations profile specification.
 - functionalSafety: The element follows the FunctionalSafety profile specification.
 - service: The element follows the Service profile specification.
+- cryptography: The elements follows the Cryptographic profile specification.
