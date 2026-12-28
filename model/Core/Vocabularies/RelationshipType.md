@@ -142,7 +142,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/configures> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - conformsTo_to
@@ -216,7 +216,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/delegatedTo> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - dependsOn_type
@@ -225,7 +225,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/dependsOn> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - doesNotAffect_from
@@ -322,7 +322,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/hasAssessmentFor> .
-            FILTER NOT EXISTS { $this rdf:type <Security/VulnAssessmentRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Security/VulnAssessmentRelationship> }
         }
 
 - hasAssociatedVulnerability_to
@@ -380,7 +380,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/hasDynamicLink> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - hasHost_from
@@ -399,7 +399,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/hasHost> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - hasInput_from
@@ -430,7 +430,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/hasInstall> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - hasOptionalDependency_type
@@ -439,7 +439,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/hasOptionalDependency> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - hasPrerequisite_type
@@ -448,7 +448,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/hasPrerequisite> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - hasProvidedDependency_type
@@ -457,7 +457,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/hasProvidedDependency> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - hasRequirement_type
@@ -466,7 +466,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/hasRequirement> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - hasResolution_from
@@ -504,7 +504,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/hasSpecification> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - hasStaticLink_type
@@ -513,7 +513,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/hasStaticLink> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - hasTest_type
@@ -522,7 +522,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/hasTest> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - hasUninstall_to
@@ -541,7 +541,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/hasUninstall> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - implementedBy_from
@@ -571,7 +571,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/invokedBy> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - performedBy_from
@@ -721,7 +721,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/runsOn> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - serializedInArtifact_from
@@ -789,7 +789,7 @@ and another SpdxDocument.
 
         SELECT $this WHERE {
             $this <Core/relationshipType> <Core/RelationshipType/usesTool> .
-            FILTER NOT EXISTS { $this rdf:type <Core/LifecycleScopedRelationship> }
+            FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* <Core/LifecycleScopedRelationship> }
         }
 
 - verifiedBy_from
