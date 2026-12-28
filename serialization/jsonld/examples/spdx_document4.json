@@ -1,6 +1,6 @@
 {
   "@context": [
-    "https://spdx.org/rdf/3.0.0/spdx-context.jsonld",
+    "https://spdx.org/rdf/3.0.1/spdx-context.jsonld",
     {
       "myNamespace": "https://some.namespace#",
       "spdxDev": "https://spdx.dev/elements/3F26391C#",
@@ -11,7 +11,7 @@
     {
       "@id": "_:creationInfo1",
       "type": "CreationInfo",
-      "specVersion": "3.0.0",
+      "specVersion": "3.0.1",
       "created": "2022-12-01T00:00:00Z",
       "createdBy": ["spdxDev:spdx-dev"]
     },
