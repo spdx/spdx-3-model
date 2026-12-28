@@ -41,7 +41,6 @@ Based on the Project Management Body of Knowledge (PMBOK), 3rd edition.
   - maxCount: 1
 - projectContract
   - type: xsd:anyURI
-  - minCount: 1
   - maxCount: 1
 - projectCharter
   - type: /Core/ExternalRef
